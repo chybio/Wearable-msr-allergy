@@ -2,6 +2,7 @@
 # Cox Proportional Hazards Models for Epidemiological Exposures
 # ==============================================================================
 
+
 cox_model <- function(x, outcome, data) {
   data <- get_incident_data(data, outcome)
   
